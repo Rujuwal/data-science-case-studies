@@ -1,0 +1,41 @@
+# Data Science Case Studies
+
+Five end-to-end business case studies completed during the Scaler data science programme. Each one goes from raw data to a business recommendation: cleaning, exploratory analysis, modelling, evaluation and a written report (PDF).
+
+**Author:** Rujuwal Garg - Data Analyst and AI Engineer
+
+## Projects
+
+| # | Project | Problem type | Techniques | Headline result | Report |
+|---|---------|--------------|------------|-----------------|--------|
+| 1 | [Jamboree: graduate admission chances](01-jamboree-linear-regression) | Regression | OLS, VIF, residual diagnostics, Ridge and Lasso | Test R² 0.816, MAE 0.043 | [PDF](01-jamboree-linear-regression/report/Jamboree_LinearRegression_RujuwalGarg.pdf) |
+| 2 | [LoanTap: loan default](02-loantap-logistic-regression) | Binary classification | Logistic regression, feature engineering, precision-recall and threshold analysis | ROC AUC 0.707 on 396k loans; cut-off 0.21 catches 60% of defaulters | [PDF](02-loantap-logistic-regression/report/LoanTap_LogisticRegression_RujuwalGarg.pdf) |
+| 3 | [Ola: driver attrition](03-ola-ensemble-learning) | Binary classification | KNN imputation, SMOTE-NC, Random Forest, Gradient Boosting, XGBoost | Test ROC AUC 0.907 (Gradient Boosting) | [PDF](03-ola-ensemble-learning/report/OLA_EnsembleLearning_RujuwalGarg.pdf) |
+| 4 | [Scaler: learner clustering](04-scaler-clustering) | Unsupervised learning | Manual peer-group flags, K-means, hierarchical (Ward) clustering | 5 learner segments from 174k records | [PDF](04-scaler-clustering/report/Scaler_Clustering_RujuwalGarg.pdf) |
+| 5 | [Zee: movie recommender systems](05-zee-recommender-systems) | Recommendation | Item and user collaborative filtering, cosine KNN on CSR, matrix factorization (cmfrec, Surprise) | MF RMSE 0.864, MAPE 26.1% | [PDF](05-zee-recommender-systems/report/Zee_RecommenderSystems_RujuwalGarg.pdf) |
+
+## Skills shown
+
+- **Data preparation:** cleaning, date parsing, aggregation to entity level, missing-value imputation (including KNN), outlier treatment, feature engineering.
+- **Modelling:** linear and logistic regression, bagging and boosting, clustering, collaborative filtering, matrix factorization.
+- **Evaluation:** train/test discipline, cross-validation, class imbalance (SMOTE-NC applied inside the folds), leakage checks, ROC and PR curves, threshold selection, RMSE and MAPE.
+- **Communication:** every project ends with insights, recommendations and limits written for a business reader.
+- **Tools:** Python, pandas, NumPy, scikit-learn, statsmodels, XGBoost, imbalanced-learn, cmfrec, Surprise, SciPy sparse matrices, matplotlib, seaborn, reportlab.
+
+## Repository layout
+
+```
+NN-project-name/
+  README.md     problem, approach, results, how to run
+  report/       the full PDF report
+  images/       selected charts used in the README
+  src/          analysis scripts and report builder
+```
+
+## Running the code
+
+```bash
+pip install -r requirements.txt
+```
+
+Raw datasets are **not** included in this repository (the case-study data is provided by Scaler, and the MovieLens data by GroupLens). Each project README says which files to place next to the scripts. Run the scripts from inside that project's `src/` folder, in the order given in the project README.

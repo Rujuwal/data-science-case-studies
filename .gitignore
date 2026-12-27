@@ -1,0 +1,7 @@
+# raw data is not tracked (provided by Scaler / GroupLens)
+*.csv
+!04-scaler-clustering/src/mapping.csv
+*.dat
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
