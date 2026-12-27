@@ -1,6 +1,6 @@
 # Data Science Case Studies
 
-Five end-to-end business case studies completed during the Scaler data science programme. Each one goes from raw data to a business recommendation: cleaning, exploratory analysis, modelling, evaluation and a written report (PDF).
+Six end-to-end business case studies completed during the Scaler data science programme. Each one goes from raw data to a business recommendation: cleaning, exploratory analysis, modelling, evaluation and a written report (PDF).
 
 **Author:** Rujuwal Garg - Data Analyst and AI Engineer
 
@@ -13,14 +13,15 @@ Five end-to-end business case studies completed during the Scaler data science p
 | 3 | [Ola: driver attrition](03-ola-ensemble-learning) | Binary classification | KNN imputation, SMOTE-NC, Random Forest, Gradient Boosting, XGBoost | Test ROC AUC 0.907 (Gradient Boosting) | [PDF](03-ola-ensemble-learning/report/OLA_EnsembleLearning_RujuwalGarg.pdf) |
 | 4 | [Scaler: learner clustering](04-scaler-clustering) | Unsupervised learning | Manual peer-group flags, K-means, hierarchical (Ward) clustering | 5 learner segments from 174k records | [PDF](04-scaler-clustering/report/Scaler_Clustering_RujuwalGarg.pdf) |
 | 5 | [Zee: movie recommender systems](05-zee-recommender-systems) | Recommendation | Item and user collaborative filtering, cosine KNN on CSR, matrix factorization (cmfrec, Surprise) | MF RMSE 0.864, MAPE 26.1% | [PDF](05-zee-recommender-systems/report/Zee_RecommenderSystems_RujuwalGarg.pdf) |
+| 6 | [AdEase: Wikipedia page-view forecasting](06-adease-time-series) | Time series forecasting | ADF/KPSS, STL decomposition, ACF/PACF, ARIMA, SARIMA, SARIMAX with a campaign flag, Prophet, rolling-window evaluation | English SARIMAX MAPE 5.7% (4.4% on Dec 2016 holdout); campaign days about 20% busier | [PDF](06-adease-time-series/report/AdEase_TimeSeries_RujuwalGarg.pdf) |
 
 ## Skills shown
 
 - **Data preparation:** cleaning, date parsing, aggregation to entity level, missing-value imputation (including KNN), outlier treatment, feature engineering.
-- **Modelling:** linear and logistic regression, bagging and boosting, clustering, collaborative filtering, matrix factorization.
-- **Evaluation:** train/test discipline, cross-validation, class imbalance (SMOTE-NC applied inside the folds), leakage checks, ROC and PR curves, threshold selection, RMSE and MAPE.
+- **Modelling:** linear and logistic regression, bagging and boosting, clustering, collaborative filtering, matrix factorization, time series (ARIMA, SARIMA, SARIMAX, Prophet).
+- **Evaluation:** train/test discipline, cross-validation, rolling-origin evaluation for time series, class imbalance (SMOTE-NC applied inside the folds), leakage checks, ROC and PR curves, threshold selection, RMSE and MAPE.
 - **Communication:** every project ends with insights, recommendations and limits written for a business reader.
-- **Tools:** Python, pandas, NumPy, scikit-learn, statsmodels, XGBoost, imbalanced-learn, cmfrec, Surprise, SciPy sparse matrices, matplotlib, seaborn, reportlab.
+- **Tools:** Python, pandas, NumPy, scikit-learn, statsmodels, XGBoost, imbalanced-learn, cmfrec, Surprise, Prophet, SciPy sparse matrices, matplotlib, seaborn, reportlab.
 
 ## Data sources
 
@@ -31,6 +32,7 @@ Five end-to-end business case studies completed during the Scaler data science p
 | 3 | Ola driver records (19,104 rows) | Scaler case-study platform (no public link) |
 | 4 | Scaler learner records, hashed (205,843 rows) | [Scaler's Drive folder](https://drive.google.com/drive/folders/12E3CmKig9QVJ5N2Hh60_T6yTnj-XTuZk) |
 | 5 | MovieLens 1M (1,000,209 ratings) | [GroupLens](https://grouplens.org/datasets/movielens/1m/), direct file [ml-1m.zip](https://files.grouplens.org/datasets/movielens/ml-1m.zip) |
+| 6 | Wikipedia web traffic, 145,063 pages x 550 days (`train_1.csv`, 278 MB) and an English campaign flag | [Scaler's Drive folder](https://drive.google.com/drive/folders/1mdgQscjqnCtdg7LGItomyK0abN6lcHBb) |
 
 Each project README has the exact file name and the folder to place it in.
 

@@ -11,3 +11,4 @@ reportlab
 pillow
 cmfrec
 scikit-surprise
+prophet
