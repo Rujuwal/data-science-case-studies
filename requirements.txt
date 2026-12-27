@@ -15,3 +15,7 @@ prophet
 tensorflow-cpu
 nltk
 lemminflect
+gensim
+seqeval
+tf-keras
+transformers<5
