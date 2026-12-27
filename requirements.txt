@@ -12,3 +12,4 @@ pillow
 cmfrec
 scikit-surprise
 prophet
+tensorflow-cpu
