@@ -13,3 +13,5 @@ cmfrec
 scikit-surprise
 prophet
 tensorflow-cpu
+nltk
+lemminflect

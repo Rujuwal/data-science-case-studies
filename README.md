@@ -1,6 +1,6 @@
 # Data Science Case Studies
 
-Seven end-to-end business case studies completed during the Scaler data science programme. Each one goes from raw data to a business recommendation: cleaning, exploratory analysis, modelling, evaluation and a written report (PDF).
+Eight end-to-end business case studies completed during the Scaler data science programme. Each one goes from raw data to a business recommendation: cleaning, exploratory analysis, modelling, evaluation and a written report (PDF).
 
 **Author:** Rujuwal Garg - Data Analyst and AI Engineer
 
@@ -15,14 +15,15 @@ Seven end-to-end business case studies completed during the Scaler data science 
 | 5 | [Zee: movie recommender systems](05-zee-recommender-systems) | Recommendation | Item and user collaborative filtering, cosine KNN on CSR, matrix factorization (cmfrec, Surprise) | MF RMSE 0.864, MAPE 26.1% | [PDF](05-zee-recommender-systems/report/Zee_RecommenderSystems_RujuwalGarg.pdf) |
 | 6 | [AdEase: Wikipedia page-view forecasting](06-adease-time-series) | Time series forecasting | ADF/KPSS, STL decomposition, ACF/PACF, ARIMA, SARIMA, SARIMAX with a campaign flag, Prophet, rolling-window evaluation | English SARIMAX MAPE 5.7% (4.4% on Dec 2016 holdout); campaign days about 20% busier | [PDF](06-adease-time-series/report/AdEase_TimeSeries_RujuwalGarg.pdf) |
 | 7 | [Porter: delivery time estimation](07-porter-neural-network-regression) | Regression, neural networks | Datetime features, outlier removal (IQR), random forest, Keras MLP with ten tuned configurations | NN test RMSE 0.33 min (random forest 2.14, linear 2.68) | [PDF](07-porter-neural-network-regression/report/Porter_NeuralNetworkRegression_RujuwalGarg.pdf) |
+| 8 | [FlipItNews: news article classification](08-flipitnews-nlp-text-classification) | Text classification (NLP) | Text cleaning and lemmatisation, Bag of Words and TF-IDF, Naive Bayes, Decision Tree, Nearest Neighbors, Random Forest, cross-validation, grid search | Naive Bayes 97.3% accuracy (TF-IDF), 98.2% (Bag of Words) on 557 test articles | [PDF](08-flipitnews-nlp-text-classification/report/FlipItNews_NLP_RujuwalGarg.pdf) |
 
 ## Skills shown
 
 - **Data preparation:** cleaning, date parsing, aggregation to entity level, missing-value imputation (including KNN), outlier treatment, feature engineering.
-- **Modelling:** linear and logistic regression, bagging and boosting, clustering, collaborative filtering, matrix factorization, time series (ARIMA, SARIMA, SARIMAX, Prophet), neural network regression (Keras).
-- **Evaluation:** train/test discipline, cross-validation, rolling-origin evaluation for time series, class imbalance (SMOTE-NC applied inside the folds), leakage checks, ROC and PR curves, threshold selection, RMSE and MAPE.
+- **Modelling:** linear and logistic regression, bagging and boosting, clustering, collaborative filtering, matrix factorization, time series (ARIMA, SARIMA, SARIMAX, Prophet), neural network regression (Keras), text classification (Bag of Words, TF-IDF, Naive Bayes).
+- **Evaluation:** train/test discipline, cross-validation, rolling-origin evaluation for time series, class imbalance (SMOTE-NC applied inside the folds), leakage checks, ROC and PR curves, threshold selection, RMSE and MAPE, precision/recall/F1 and confusion matrices, duplicate-leakage checks.
 - **Communication:** every project ends with insights, recommendations and limits written for a business reader.
-- **Tools:** Python, pandas, NumPy, scikit-learn, statsmodels, XGBoost, imbalanced-learn, cmfrec, Surprise, Prophet, TensorFlow / Keras, SciPy sparse matrices, matplotlib, seaborn, reportlab.
+- **Tools:** Python, pandas, NumPy, scikit-learn, statsmodels, XGBoost, imbalanced-learn, cmfrec, Surprise, Prophet, TensorFlow / Keras, NLTK, lemminflect, SciPy sparse matrices, matplotlib, seaborn, reportlab.
 
 ## Data sources
 
@@ -35,6 +36,7 @@ Seven end-to-end business case studies completed during the Scaler data science 
 | 5 | MovieLens 1M (1,000,209 ratings) | [GroupLens](https://grouplens.org/datasets/movielens/1m/), direct file [ml-1m.zip](https://files.grouplens.org/datasets/movielens/ml-1m.zip) |
 | 6 | Wikipedia web traffic, 145,063 pages x 550 days (`train_1.csv`, 278 MB) and an English campaign flag | [Scaler's Drive folder](https://drive.google.com/drive/folders/1mdgQscjqnCtdg7LGItomyK0abN6lcHBb) |
 | 7 | Porter deliveries, 175,777 orders (`data_2.csv`, 15.7 MB) | [Scaler's Drive file](https://drive.google.com/file/d/1kkgBGldeswHBgVKEJiqqG7VZvqZNMc-5/view) |
+| 8 | FlipItNews articles, 2,225 rows (`flipitnews-data.csv`, 5 MB) | [Scaler's Drive file](https://drive.google.com/file/d/1I3-pQFzbSufhpMrUKAROBLGULXcWiB9u/view) |
 
 Each project README has the exact file name and the folder to place it in.
 
