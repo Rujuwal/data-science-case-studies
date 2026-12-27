@@ -22,6 +22,18 @@ Five end-to-end business case studies completed during the Scaler data science p
 - **Communication:** every project ends with insights, recommendations and limits written for a business reader.
 - **Tools:** Python, pandas, NumPy, scikit-learn, statsmodels, XGBoost, imbalanced-learn, cmfrec, Surprise, SciPy sparse matrices, matplotlib, seaborn, reportlab.
 
+## Data sources
+
+| # | Dataset | Where to get it |
+|---|---------|-----------------|
+| 1 | Jamboree admissions (500 rows) | [Direct CSV link](https://d2beiqkhq929f0.cloudfront.net/public_assets/assets/000/001/839/original/Jamboree_Admission.csv) from the Scaler case study |
+| 2 | LoanTap loans (396,030 rows) | Scaler case-study platform (no public link) |
+| 3 | Ola driver records (19,104 rows) | Scaler case-study platform (no public link) |
+| 4 | Scaler learner records, hashed (205,843 rows) | [Scaler's Drive folder](https://drive.google.com/drive/folders/12E3CmKig9QVJ5N2Hh60_T6yTnj-XTuZk) |
+| 5 | MovieLens 1M (1,000,209 ratings) | [GroupLens](https://grouplens.org/datasets/movielens/1m/), direct file [ml-1m.zip](https://files.grouplens.org/datasets/movielens/ml-1m.zip) |
+
+Each project README has the exact file name and the folder to place it in.
+
 ## Repository layout
 
 ```
@@ -38,4 +50,4 @@ NN-project-name/
 pip install -r requirements.txt
 ```
 
-Raw datasets are **not** included in this repository (the case-study data is provided by Scaler, and the MovieLens data by GroupLens). Each project README says which files to place next to the scripts. Run the scripts from inside that project's `src/` folder, in the order given in the project README.
+Raw datasets are **not** included in this repository (the case-study data is provided by Scaler, and the MovieLens data by GroupLens). The table above and each project README say where to get them and which files to place next to the scripts. Run the scripts from inside that project's `src/` folder, in the order given in the project README.

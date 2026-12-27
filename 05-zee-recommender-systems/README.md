@@ -2,7 +2,7 @@
 
 **Goal:** build and compare recommenders from past ratings so a streaming service can suggest movies viewers are likely to enjoy.
 
-**Data:** MovieLens 1M (GroupLens): 1,000,209 ratings from 6,040 users on 3,706 movies; the user-movie matrix is 95.5% empty.
+**Data:** MovieLens 1M (GroupLens): 1,000,209 ratings from 6,040 users on 3,706 rated movies (3,883 in the catalogue); the user-movie matrix is 95.5% empty.
 
 ## Approach
 1. Read the `::`-separated .dat files, merge ratings, users and movies, derive release year and decade, EDA.
@@ -24,8 +24,15 @@
 
 Full write-up: [report/Zee_RecommenderSystems_RujuwalGarg.pdf](report/Zee_RecommenderSystems_RujuwalGarg.pdf)
 
+## Data source
+- **Dataset:** MovieLens 1M from GroupLens Research, University of Minnesota.
+- **Download:** [ml-1m.zip](https://files.grouplens.org/datasets/movielens/ml-1m.zip) (about 6 MB; dataset page: https://grouplens.org/datasets/movielens/1m/).
+- **Scaler's copy:** the case study ships the same three files as `zee-ratings.dat`, `zee-users.dat` and `zee-movies.dat` (with a header line added) in a [Google Drive folder](https://drive.google.com/drive/folders/1qe3di-dDXC4uMZp8dGIv-J_bFHoKjrWi). Either source works; the scripts detect the header line.
+- **Citation:** F. Maxwell Harper and Joseph A. Konstan, "The MovieLens Datasets: History and Context", ACM Transactions on Interactive Intelligent Systems 5(4), 2015.
+- The data is not redistributed in this repo.
+
 ## How to run
-Download MovieLens 1M and place `ratings.dat`, `users.dat` and `movies.dat` in `src/` (the files used here start with a header line, so the scripts skip the first line of each). From `src/`:
+Unzip the data and place `ratings.dat`, `users.dat` and `movies.dat` in `src/` (rename the Scaler copy by dropping the `zee-` prefix). From `src/`:
 ```bash
 python prep_eda.py    # parse, merge, EDA and figures
 python models.py      # recommenders, MF, embeddings, new-user method

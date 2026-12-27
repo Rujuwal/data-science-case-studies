@@ -28,8 +28,12 @@
 
 Full write-up: [report/OLA_EnsembleLearning_RujuwalGarg.pdf](report/OLA_EnsembleLearning_RujuwalGarg.pdf)
 
+## Data source
+- **Dataset:** Ola driver monthly records (`ola_driver.csv` in the case-study brief), 19,104 rows x 13 columns including an index, supplied by Scaler for the Ola business case.
+- **Access:** the file is available to Scaler learners from the case-study page on the Scaler platform. There is no public download link, and the data is not redistributed in this repo.
+
 ## How to run
-Place the Ola driver file as `data.csv` (provided with the Scaler case study) in `src/`, then from `src/`:
+Save the Ola file into `src/` as `data.csv`, then from `src/`:
 ```bash
 python analysis.py
 python build_pdf.py

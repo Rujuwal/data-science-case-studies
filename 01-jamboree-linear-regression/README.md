@@ -20,8 +20,13 @@
 
 Full write-up: [report/Jamboree_LinearRegression_RujuwalGarg.pdf](report/Jamboree_LinearRegression_RujuwalGarg.pdf)
 
+## Data source
+- **Dataset:** Jamboree graduate admissions data, 500 rows x 9 columns, supplied with the Scaler case study.
+- **Download:** [Jamboree_Admission.csv](https://d2beiqkhq929f0.cloudfront.net/public_assets/assets/000/001/839/original/Jamboree_Admission.csv) (public link from the case-study brief).
+- The file is not redistributed in this repo.
+
 ## How to run
-Place `Jamboree_Admission.csv` (provided with the Scaler case study) in `src/`, then from `src/`:
+Download the file above into `src/` as `Jamboree_Admission.csv`, then from `src/`:
 ```bash
 python analysis.py     # analysis, figures, results.pkl
 python build_pdf.py    # builds the PDF report

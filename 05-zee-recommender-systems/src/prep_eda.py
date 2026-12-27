@@ -19,10 +19,15 @@ OCC = {0: "other / not specified", 1: "academic/educator", 2: "artist", 3: "cler
        19: "unemployed", 20: "writer"}
 
 # ------------------------------------------------------------------ read
-# every file starts with a header line, fields are separated by '::'
-ratings = pd.read_csv("ratings.dat", sep="::", engine="python", skiprows=1, names=["UserID", "MovieID", "Rating", "Timestamp"])
-users = pd.read_csv("users.dat", sep="::", engine="python", skiprows=1, names=["UserID", "Gender", "Age", "Occupation", "Zip"], dtype={"Zip": str})
-movies = pd.read_csv("movies.dat", sep="::", engine="python", skiprows=1, names=["MovieID", "Title", "Genres"], encoding="ISO-8859-1")
+# fields are separated by '::'. The Scaler copy of the files has a header line, the original GroupLens
+# ml-1m files do not, so the header is skipped only when the first line does not start with a digit.
+def hdr(path):
+    with open(path, encoding="ISO-8859-1") as f:
+        return 0 if f.readline()[:1].isdigit() else 1
+
+ratings = pd.read_csv("ratings.dat", sep="::", engine="python", skiprows=hdr("ratings.dat"), names=["UserID", "MovieID", "Rating", "Timestamp"])
+users = pd.read_csv("users.dat", sep="::", engine="python", skiprows=hdr("users.dat"), names=["UserID", "Gender", "Age", "Occupation", "Zip"], dtype={"Zip": str})
+movies = pd.read_csv("movies.dat", sep="::", engine="python", skiprows=hdr("movies.dat"), names=["MovieID", "Title", "Genres"], encoding="ISO-8859-1")
 R["shapes"] = {"ratings": ratings.shape, "users": users.shape, "movies": movies.shape}
 R["dtypes"] = {"ratings": ratings.dtypes.astype(str).to_dict(), "users": users.dtypes.astype(str).to_dict(), "movies": movies.dtypes.astype(str).to_dict()}
 R["nulls"] = {"ratings": int(ratings.isna().sum().sum()), "users": int(users.isna().sum().sum()), "movies": int(movies.isna().sum().sum())}

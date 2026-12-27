@@ -20,8 +20,13 @@
 
 Full write-up: [report/Scaler_Clustering_RujuwalGarg.pdf](report/Scaler_Clustering_RujuwalGarg.pdf)
 
+## Data source
+- **Dataset:** `scaler_hashed_for_students.csv`, 205,843 rows x 7 columns of learner records with hashed (anonymised) company and learner ids, shared by Scaler for the clustering business case.
+- **Download:** [Scaler's Google Drive folder for this case study](https://drive.google.com/drive/folders/12E3CmKig9QVJ5N2Hh60_T6yTnj-XTuZk) (access is controlled by Scaler). The data is not redistributed in this repo.
+- `src/mapping.csv` is my own job-position normalisation table built during cleaning (it contains job titles only).
+
 ## How to run
-Place the learner file as `data.csv` (provided with the Scaler case study) in `src/`, then from `src/`:
+Save the learner file into `src/` as `data.csv`, then from `src/`:
 ```bash
 python prep.py      # cleaning and feature preparation
 python manual.py    # manual clustering flags and top-N tables
